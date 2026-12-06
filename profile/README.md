@@ -19,6 +19,7 @@ Náš web: [plajta.eu](https://plajta.eu/)
 13. Mobility hackathon 2025 - [DUMBASS](https://github.com/Plajta/DUMBASS)
 14. Aimtec hackathon 2026 - [Prometheus](https://github.com/Plajta/prometheus-fw)
 15. HackKosice 2026 - [Oezys](https://github.com/Plajta/Oezys) **Vítěz celého hackathonu**, **1. místo z kategorie UJPŠ challenge**
+16. HackFJFI 2026 - "Show me the Hotspots!" Challenge
 
 ### Rozpracované projekty
 - **Dronogeddon** - Programování autonomního řízení DJI Tello drona ([ROS verze](https://github.com/Plajta/Dronogeddon-ros), [Deprecated verze](https://github.com/Plajta/Dronogeddon))
