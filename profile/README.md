@@ -1,6 +1,6 @@
 ## Plajta
 ### Intro
-Jsme tým několika středoškolských studentů co se šíleně nudí a tak jezdíme na spoustu hackathonů (a ne jenom kvůli jídlu!). Máme rozpracovaných i pár projektů a dokonce se nám povedlo nějaké ty hackathony vyhrát.
+Jsme tým několika středoškolských a vysokoškolských studentů co se šíleně nudí a tak jezdíme na spoustu hackathonů (a ne jenom kvůli jídlu!). Máme rozpracovaných i pár projektů a dokonce se nám povedlo nějaké ty hackathony vyhrát.
 Náš web: [plajta.eu](https://plajta.eu/)
 
 ### Hackathony
